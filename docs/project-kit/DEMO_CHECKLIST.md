@@ -41,13 +41,19 @@ Pastikan laptop dan ponsel Android terhubung ke **jaringan Wi-Fi / Hotspot yang 
 # 1. Cek alamat IPv4 laptop pada jaringan Wi-Fi (misal: 192.168.1.10)
 ipconfig
 
-# 2. Siapkan database bersih + data seeder demo & bangun aset CSS Blade
+# 2. Siapkan database bersih + data seeder dasar & bangun aset CSS Blade
 Set-Location admin
 php artisan migrate:fresh --seed
 php artisan config:clear
 npm run build
 
-# 3. Jalankan server agar dapat diakses dari browser laptop DAN ponsel Android
+# 3. (SANGAT DISARANKAN) Muat Data Demo Realistis untuk Presentasi
+# Mengisi 12 karyawan fiktif, 21 hari transaksi riwayat absensi,
+# 3 pengajuan izin aktif menunggu persetujuan atasan, 3 absensi lupa checkout
+# untuk demo koreksi admin, dan kantor cabang Surabaya untuk demo radius GPS:
+php artisan db:seed --class=DemoDataSeeder
+
+# 4. Jalankan server agar dapat diakses dari browser laptop DAN ponsel Android
 php artisan serve --host=0.0.0.0 --port=8000
 ```
 
@@ -74,6 +80,17 @@ flutter run --dart-define=API_BASE_URL=http://<IP_LAPTOP>:8000/api/v1
 | `karyawan2` | `password123` | Rizky Pratama (`KRY-002`) | `karyawan` | Akun cadangan karyawan kedua |
 
 > **Penting — Pengikatan Perangkat (`device_id`):** Bila Anda menggunakan **1 ponsel Android yang sama** untuk berganti akun dari `karyawan1` ke `atasan` lalu kembali lagi, akun akan terikat ke ID ponsel tersebut tanpa konflik. Namun jika satu akun ingin dipindah ke ponsel kedua, gunakan tombol **Reset Perangkat** pada menu **Karyawan** di Web Admin.
+
+### 3.4 Data Tambahan Seeder Demo Realistis (`DemoDataSeeder.php`)
+
+Menjalankan `php artisan db:seed --class=DemoDataSeeder` melengkapi database dengan data realistis tanpa menimpa atau merusak akun demo utama:
+
+| Komponen | Isi & Manfaat Demo |
+|---|---|
+| **Master Data** | • **5 Departemen**: TI, SDM, Operasional, Keuangan & Akuntansi, Pemasaran & Penjualan.<br>• **6 Jabatan**: Direktur Utama, Manager, Supervisor, Staff Senior, Staff Junior, Spesialis Teknis.<br>• **4 Shift**: Reguler (08:00–16:00), Shift Pagi (07:00–15:00), Shift Siang (13:00–21:00), Shift Manajemen (08:30–17:30).<br>• **3 Lokasi Kantor**: Termasuk *Kantor Regional Surabaya (Jauh)* yang dapat dipilih untuk mendemokan penolakan geofence (`OUT_OF_RADIUS`).<br>• **17 Hari Libur Nasional 2026**: Kalender lengkap tahun 2026. |
+| **12 Karyawan Realistis** | • 12 akun karyawan (`KRY-003` s/d `KRY-014`, misal: `dewi.lestari`, `bambang.pamungkas`, `eka.nurhayati`, dll.) dengan password default `password123`.<br>• Jadwal aktif terisi untuk hari kerja lampau dan mendatang (+14 hari). |
+| **Riwayat Absensi 21 Hari** | • Transaksi absensi lampau 21 hari kerja dengan variasi status (`hadir`, `terlambat`, `izin`, `sakit`, `alpa`), skor kemiripan wajah valid (0.78–0.94 > threshold 0.2167), dan koordinat GPS realistis di sekitar kantor pusat.<br>• **3 Rekaman Lupa Checkout** (`jam_pulang` kosong): Siap digunakan untuk mendemokan fitur **Koreksi Absensi** oleh Admin di web (`/admin/absensi`).<br>• **Riwayat `karyawan1`**: Terisi 6 hari lampau sehingga menu Riwayat di mobile tidak kosong, tetapi **hari ini (`today()`) tetap bersih/belum absen** agar tombol Absen Masuk siap didemokan langsung. |
+| **Pengajuan Izin Aktif & Lampau** | • **3 Pengajuan Izin Menunggu** (Dewi Lestari [cuti], Bambang Pamungkas [sakit], Eka Nurhayati [izin]) yang ditujukan kepada Ahmad Fauzi (`atasan`): Siap didemokan langsung di layar **Persetujuan Izin** aplikasi mobile maupun web tanpa harus membuat data baru terlebih dahulu.<br>• Pengajuan izin lampau (disetujui & ditolak) untuk melengkapi riwayat. |
 
 ---
 
