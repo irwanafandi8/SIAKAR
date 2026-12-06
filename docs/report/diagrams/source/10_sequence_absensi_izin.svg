@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2080" height="1660" viewBox="0 0 2080 1660"><defs><marker id="aF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#2B2B4F"/></marker><marker id="aO" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#2B2B4F" stroke-width="1.6"/></marker><marker id="aT" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M1,1 L15,8 L1,15 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDo" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDf" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#2B2B4F" stroke="#2B2B4F" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="1040.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1E1E49">Sequence Diagram — Absen Masuk (Check-In) &amp; Persetujuan Izin Atasan</text>
+<text x="1040.0" y="58.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#5B5B7A">Interaksi end-to-end antara Klien Mobile (TFLite + GPS) dan Otoritas Server Laravel (Haversine, Cosine Similarity ≥ 0,2167, Transaksi DB)</text>
+<ellipse cx="110.0" cy="100.6" rx="8.6" ry="8.6" fill="#fff" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="110.0" y1="109.2" x2="110.0" y2="132.6" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="94.4" y1="118.5" x2="125.6" y2="118.5" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="110.0" y1="132.6" x2="97.5" y2="152.8" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="110.0" y1="132.6" x2="122.5" y2="152.8" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="110.0" y="177.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49">Karyawan / Atasan</text>
+<line x1="110.0" y1="190.0" x2="110.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="92.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="288.9" y="109.0" width="162.3" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="370.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:AttendanceCapture /</text>
+<text x="370.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">ApprovalCubit</text>
+<line x1="370.0" y1="190.0" x2="370.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="352.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="595.3" y="109.0" width="149.4" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="670.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:TFLite Services &amp;</text>
+<text x="670.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">LocationService</text>
+<line x1="670.0" y1="190.0" x2="670.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="652.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="905.0" y="109.0" width="140.0" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="975.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:ApiClient</text>
+<text x="975.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">(Dio Multipart)</text>
+<line x1="975.0" y1="190.0" x2="975.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="957.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="1187.8" y="109.0" width="174.3" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="1275.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:Attendance / Approval</text>
+<text x="1275.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Controller (API V1)</text>
+<line x1="1275.0" y1="190.0" x2="1275.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="1257.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="1503.9" y="109.0" width="162.3" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="1585.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:AttendanceService /</text>
+<text x="1585.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">LeaveService</text>
+<line x1="1585.0" y1="190.0" x2="1585.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="1567.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="1819.3" y="109.0" width="141.4" height="54.0" rx="4" fill="#F1F7EF" stroke="#2B2B4F" stroke-width="1.8"/>
+<text x="1890.0" y="132.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1E1E49" text-decoration="underline">:MySQL &amp; Private</text>
+<text x="1890.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Storage</text>
+<line x1="1890.0" y1="190.0" x2="1890.0" y2="1585.0" stroke="#6E738D" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="1872.0" y="1585.0" width="36.0" height="8.0" rx="0" fill="#DCE3DC" stroke="#2B2B4F" stroke-width="1.2"/>
+<rect x="103.0" y="252.0" width="14.0" height="713.0" rx="0" fill="#FDEBD3" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="363.0" y="258.0" width="14.0" height="702.0" rx="0" fill="#DCE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="663.0" y="290.0" width="14.0" height="152.0" rx="0" fill="#EAF6EE" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="968.0" y="468.0" width="14.0" height="462.0" rx="0" fill="#DCE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1268.0" y="498.0" width="14.0" height="410.0" rx="0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1578.0" y="528.0" width="14.0" height="360.0" rx="0" fill="#FEF7EC" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1883.0" y="558.0" width="14.0" height="36.0" rx="0" fill="#EFE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1883.0" y="692.0" width="14.0" height="40.0" rx="0" fill="#EFE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="103.0" y="1034.0" width="14.0" height="531.0" rx="0" fill="#FDEBD3" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="363.0" y="1040.0" width="14.0" height="520.0" rx="0" fill="#DCE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="968.0" y="1072.0" width="14.0" height="466.0" rx="0" fill="#DCE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1268.0" y="1102.0" width="14.0" height="414.0" rx="0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1578.0" y="1132.0" width="14.0" height="362.0" rx="0" fill="#FEF7EC" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1883.0" y="1162.0" width="14.0" height="38.0" rx="0" fill="#EFE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1883.0" y="1252.0" width="14.0" height="44.0" rx="0" fill="#EFE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="1883.0" y="1434.0" width="14.0" height="34.0" rx="0" fill="#EFE8F8" stroke="#2B2B4F" stroke-width="1.4"/>
+<rect x="64.0" y="660.0" width="1872.0" height="295.0" rx="0" fill="none" stroke="#1E1E49" stroke-width="1.8"/>
+<polygon points="64.0,660.0 112.0,660.0 112.0,677.0 103.0,684.0 64.0,684.0" fill="#FFF1D6" stroke="#1E1E49" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="86.0" y="676.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#9A5B00">alt</text>
+<rect x="125.0" y="663.6" width="295.3" height="18.8" rx="3" fill="#FFFDF5" stroke="none" stroke-width="0"/>
+<text x="272.7" y="677.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#9A5B00">[d ≤ radius_meter DAN skor kemiripan s ≥ 0,2167]</text>
+<line x1="64.0" y1="826.0" x2="1936.0" y2="826.0" stroke="#1E1E49" stroke-width="1.5" stroke-dasharray="8 5"/>
+<rect x="125.0" y="831.6" width="324.6" height="18.8" rx="3" fill="#FFFDF5" stroke="none" stroke-width="0"/>
+<text x="287.3" y="845.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#9A5B00">[di luar radius kantor ATAU skor kemiripan s &lt; 0,2167]</text>
+<rect x="64.0" y="1218.0" width="1872.0" height="337.0" rx="0" fill="none" stroke="#1E1E49" stroke-width="1.8"/>
+<polygon points="64.0,1218.0 112.0,1218.0 112.0,1235.0 103.0,1242.0 64.0,1242.0" fill="#FFF1D6" stroke="#1E1E49" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="86.0" y="1234.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" fill="#9A5B00">alt</text>
+<rect x="125.0" y="1221.6" width="180.6" height="18.8" rx="3" fill="#FFFDF5" stroke="none" stroke-width="0"/>
+<text x="215.3" y="1235.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#9A5B00">[tindakan == Setujui (approve)]</text>
+<line x1="64.0" y1="1402.0" x2="1936.0" y2="1402.0" stroke="#1E1E49" stroke-width="1.5" stroke-dasharray="8 5"/>
+<rect x="125.0" y="1407.6" width="160.8" height="18.8" rx="3" fill="#FFFDF5" stroke="none" stroke-width="0"/>
+<text x="205.4" y="1421.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#9A5B00">[tindakan == Tolak (reject)]</text>
+<rect x="55.0" y="206.0" width="1890.0" height="30.0" rx="5" fill="#1E1E49" stroke="#1E1E49" stroke-width="1.4"/>
+<text x="1000.0" y="226.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">BAGIAN A — ALUR ABSEN MASUK (POST /api/v1/attendance/check-in)</text>
+<polyline points="117.0,266.0 363.0,266.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="97.0" y="245.6" width="286.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="258.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">1: tekan Absen Masuk &amp; ikuti gerakan Liveness L1</text>
+<polyline points="377.0,296.0 663.0,296.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="374.5" y="275.6" width="291.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="520.0" y="288.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">2: getCurrentPosition() &amp; verifikasi wajah kamera</text>
+<polyline points="677.0,322.0 723.0,322.0 723.0,348.0 679.0,348.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="731.0" y="326.6" width="310.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="886.2" y="339.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">3: cek !isMocked, detector.tflite ≥ 0,52 &amp; Liveness L1</text>
+<polyline points="677.0,374.0 723.0,374.0 723.0,400.0 679.0,400.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="731.0" y="378.6" width="306.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="884.2" y="391.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">4: extractEmbedding(112×112) → vektor 128-d L2-norm</text>
+<polyline points="663.0,432.0 377.0,432.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="354.2" y="411.6" width="331.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="520.0" y="424.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">koordinat GPS + embedding[128] + liveness_passed + foto</text>
+<polyline points="377.0,474.0 968.0,474.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="539.9" y="453.6" width="265.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="466.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">5: submitAttendance(check-in, payload, photo)</text>
+<polyline points="982.0,504.0 1268.0,504.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="978.5" y="483.6" width="293.1" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="496.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">6: POST /api/v1/attendance/check-in (+ X-Device-Id)</text>
+<polyline points="1282.0,534.0 1578.0,534.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1304.7" y="513.6" width="250.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="526.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">7: checkIn(karyawan, validatedData, photo)</text>
+<polyline points="1592.0,564.0 1883.0,564.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1563.1" y="543.6" width="348.8" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="556.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">8: baca data_wajah aktif, hari_libur, jadwal &amp; lokasi_kantor</text>
+<polyline points="1883.0,590.0 1592.0,590.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1592.7" y="569.6" width="289.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="582.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">jadwal shift, daftar lokasi, embedding terenkripsi</text>
+<polyline points="1592.0,614.0 1638.0,614.0 1638.0,640.0 1594.0,640.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1646.0" y="618.6" width="333.5" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1812.7" y="631.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">9: Haversine (d ≤ radius) &amp; Cosine Similarity (s ≥ 0,2167)</text>
+<polyline points="1592.0,700.0 1883.0,700.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1549.1" y="679.6" width="376.9" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="692.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">10: INSERT absensi (hadir/terlambat) &amp; simpan foto_masuk privat</text>
+<polyline points="1883.0,726.0 1592.0,726.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1642.3" y="705.6" width="190.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="718.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">id_absensi &amp; path foto tersimpan</text>
+<polyline points="1578.0,752.0 1282.0,752.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1273.4" y="731.6" width="313.2" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="744.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">AttendanceResource (status, jam_masuk, skor_wajah)</text>
+<polyline points="1268.0,776.0 982.0,776.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1011.0" y="755.6" width="228.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="768.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">HTTP 201 Created {success: true, data}</text>
+<polyline points="968.0,796.0 377.0,796.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="589.2" y="775.6" width="166.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="788.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">AttendanceSubmissionResult</text>
+<polyline points="363.0,814.0 117.0,814.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="76.7" y="793.6" width="326.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="806.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">tampilkan bukti Hadir / Terlambat &amp; sinkronkan Beranda</text>
+<polyline points="1578.0,864.0 1282.0,864.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1249.5" y="843.6" width="361.1" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="856.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">lempar DomainException (OUT_OF_RADIUS / FACE_MISMATCH)</text>
+<polyline points="1268.0,888.0 982.0,888.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="992.8" y="867.6" width="264.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="880.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">HTTP 422 {code, distance_meter / similarity}</text>
+<polyline points="968.0,912.0 377.0,912.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="557.2" y="891.6" width="230.6" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="904.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">ServerFailure(pesan Bahasa Indonesia)</text>
+<polyline points="363.0,938.0 117.0,938.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="122.4" y="917.6" width="235.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="930.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">tampilkan alasan penolakan ke pengguna</text>
+<rect x="55.0" y="986.0" width="1890.0" height="30.0" rx="5" fill="#1E1E49" stroke="#1E1E49" stroke-width="1.4"/>
+<text x="1000.0" y="1006.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff">BAGIAN B — ALUR PERSETUJUAN IZIN ATASAN (POST /api/v1/approvals/{id}/approve | reject)</text>
+<polyline points="117.0,1048.0 363.0,1048.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="74.3" y="1027.6" width="331.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="1040.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">11: Atasan buka daftar Persetujuan &amp; tekan Setujui / Tolak</text>
+<polyline points="377.0,1078.0 968.0,1078.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="530.6" y="1057.6" width="283.9" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="1070.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">12: approveLeave(idIzin) atau rejectLeave(idIzin)</text>
+<polyline points="982.0,1108.0 1268.0,1108.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="972.1" y="1087.6" width="305.8" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="1100.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">13: POST /api/v1/approvals/{id}/approve (atau /reject)</text>
+<polyline points="1282.0,1138.0 1578.0,1138.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1286.9" y="1117.6" width="286.3" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="1130.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">14: approve(atasan, idIzin) / reject(atasan, idIzin)</text>
+<polyline points="1592.0,1168.0 1883.0,1168.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1541.3" y="1147.6" width="392.5" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1160.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">15: find(idIzin) &amp; validasi pemohon.id_atasan == atasan.id_karyawan</text>
+<polyline points="1883.0,1194.0 1592.0,1194.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1620.5" y="1173.6" width="234.1" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1186.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">data pengajuan_izin (status = menunggu)</text>
+<polyline points="1592.0,1260.0 1883.0,1260.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1529.6" y="1239.6" width="415.8" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1252.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">16: DB::transaction: status='disetujui' + UPSERT absensi (izin/sakit/cuti)</text>
+<polyline points="1883.0,1290.0 1592.0,1290.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1663.8" y="1269.6" width="147.5" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1282.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">transaksi commit sukses</text>
+<polyline points="1578.0,1318.0 1282.0,1318.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1329.0" y="1297.6" width="202.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="1310.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">LeaveResource (status = disetujui)</text>
+<polyline points="1268.0,1342.0 982.0,1342.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1024.0" y="1321.6" width="202.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="1334.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">HTTP 200 OK {success: true, data}</text>
+<polyline points="968.0,1364.0 377.0,1364.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="621.3" y="1343.6" width="102.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="1356.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">ApprovalSuccess</text>
+<polyline points="363.0,1386.0 117.0,1386.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="99.8" y="1365.6" width="280.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="1378.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">perbarui daftar izin &amp; tampilkan status Disetujui</text>
+<polyline points="1592.0,1442.0 1883.0,1442.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1559.8" y="1421.6" width="355.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1434.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#1E1E49">17: UPDATE pengajuan_izin SET status='ditolak', id_penyetuju</text>
+<polyline points="1883.0,1464.0 1592.0,1464.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1685.8" y="1443.6" width="103.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1737.5" y="1456.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">status diperbarui</text>
+<polyline points="1578.0,1488.0 1282.0,1488.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1334.3" y="1467.6" width="191.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1430.0" y="1480.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">LeaveResource (status = ditolak)</text>
+<polyline points="1268.0,1510.0 982.0,1510.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="1024.0" y="1489.6" width="202.0" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1125.0" y="1502.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">HTTP 200 OK {success: true, data}</text>
+<polyline points="968.0,1530.0 377.0,1530.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="621.3" y="1509.6" width="102.4" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="672.5" y="1522.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">ApprovalSuccess</text>
+<polyline points="363.0,1546.0 117.0,1546.0" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#aO)"/>
+<rect x="105.1" y="1525.6" width="269.7" height="16.8" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="1538.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" fill="#3B4256">perbarui daftar izin &amp; tampilkan status Ditolak</text>
+<text x="1040.0" y="1636.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#5B5B7A">Seluruh pemeriksaan otoritatif (waktu Asia/Jakarta, geofencing Haversine, ambang cosine 0,2167, relasi id_atasan, dan transaksi DB) dieksekusi di sisi server.</text></svg>

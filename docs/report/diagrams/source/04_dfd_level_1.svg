@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1500" viewBox="0 0 1880 1500"><defs><marker id="aF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#2B2B4F"/></marker><marker id="aO" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#2B2B4F" stroke-width="1.6"/></marker><marker id="aT" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M1,1 L15,8 L1,15 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDo" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDf" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#2B2B4F" stroke="#2B2B4F" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="940.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1E1E49">DFD Level 1 — Dekomposisi Sistem Absensi Karyawan (SIAKAR)</text>
+<text x="940.0" y="60.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#5B5B7A">Proses 1.0 – 6.0 dan penyimpanan data D1 – D6 (12 tabel basis data); seimbang dengan DFD Level 0</text>
+<rect x="49.3" y="615.6" width="111.4" height="48.9" rx="0" fill="#FDEBD3" stroke="#2B2B4F" stroke-width="2"/>
+<text x="105.0" y="645.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">Karyawan</text>
+<rect x="1686.5" y="405.6" width="107.1" height="48.9" rx="0" fill="#FDEBD3" stroke="#2B2B4F" stroke-width="2"/>
+<text x="1740.0" y="435.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">Admin HR</text>
+<rect x="1697.0" y="1055.6" width="86.0" height="48.9" rx="0" fill="#FDEBD3" stroke="#2B2B4F" stroke-width="2"/>
+<text x="1740.0" y="1085.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">Atasan</text>
+<ellipse cx="1250.0" cy="200.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1170.9" y1="165.0" x2="1329.1" y2="165.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="1250.0" y="157.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">1.0</text>
+<text x="1250.0" y="188.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Autentikasi &amp;</text>
+<text x="1250.0" y="205.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Device Binding</text>
+<ellipse cx="420.0" cy="470.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="340.9" y1="435.0" x2="499.1" y2="435.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="420.0" y="427.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">2.0</text>
+<text x="420.0" y="458.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Registrasi</text>
+<text x="420.0" y="475.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Wajah</text>
+<ellipse cx="420.0" cy="930.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="340.9" y1="895.0" x2="499.1" y2="895.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="420.0" y="887.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">3.0</text>
+<text x="420.0" y="918.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Absensi Masuk</text>
+<text x="420.0" y="935.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; Pulang</text>
+<ellipse cx="1420.0" cy="470.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1340.9" y1="435.0" x2="1499.1" y2="435.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="1420.0" y="427.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">5.0</text>
+<text x="1420.0" y="458.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Manajemen Master</text>
+<text x="1420.0" y="475.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Data &amp; Jadwal</text>
+<ellipse cx="1420.0" cy="830.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1340.9" y1="795.0" x2="1499.1" y2="795.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="1420.0" y="787.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">6.0</text>
+<text x="1420.0" y="818.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Monitoring, Koreksi</text>
+<text x="1420.0" y="835.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; Laporan CSV</text>
+<ellipse cx="1420.0" cy="1190.0" rx="92.0" ry="92.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1340.9" y1="1155.0" x2="1499.1" y2="1155.0" stroke="#2B2B4F" stroke-width="1.2"/>
+<text x="1420.0" y="1147.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1E1E49">4.0</text>
+<text x="1420.0" y="1178.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Pengajuan &amp;</text>
+<text x="1420.0" y="1195.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Persetujuan Izin</text>
+<rect x="852.4" y="304.4" width="155.3" height="51.3" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="852.4" y1="304.4" x2="1007.7" y2="304.4" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="852.4" y1="355.6" x2="1007.7" y2="355.6" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="896.4" y1="304.4" x2="896.4" y2="355.6" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="874.4" y="335.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D1</text>
+<text x="952.0" y="326.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Pengguna &amp;</text>
+<text x="952.0" y="342.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Token Akses</text>
+<rect x="664.5" y="574.4" width="190.9" height="51.3" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="664.5" y1="574.4" x2="855.5" y2="574.4" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="664.5" y1="625.6" x2="855.5" y2="625.6" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="708.5" y1="574.4" x2="708.5" y2="625.6" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="686.5" y="605.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D2</text>
+<text x="782.0" y="596.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Data Wajah</text>
+<text x="782.0" y="612.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">(embedding + foto)</text>
+<rect x="654.9" y="804.4" width="210.2" height="51.3" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="654.9" y1="804.4" x2="865.1" y2="804.4" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="654.9" y1="855.6" x2="865.1" y2="855.6" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="698.9" y1="804.4" x2="698.9" y2="855.6" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="676.9" y="835.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D6</text>
+<text x="782.0" y="826.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Jadwal, Shift, Lokasi</text>
+<text x="782.0" y="842.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; Hari Libur</text>
+<rect x="690.3" y="1044.4" width="139.4" height="51.3" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="690.3" y1="1044.4" x2="829.7" y2="1044.4" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="690.3" y1="1095.6" x2="829.7" y2="1095.6" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="734.3" y1="1044.4" x2="734.3" y2="1095.6" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="712.3" y="1075.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D3</text>
+<text x="782.0" y="1066.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Absensi &amp;</text>
+<text x="782.0" y="1082.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Foto Bukti</text>
+<rect x="1045.6" y="744.4" width="208.9" height="51.3" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="1045.6" y1="744.4" x2="1254.4" y2="744.4" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1045.6" y1="795.6" x2="1254.4" y2="795.6" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="1089.6" y1="744.4" x2="1089.6" y2="795.6" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="1067.6" y="775.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D5</text>
+<text x="1172.0" y="766.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Master Karyawan,</text>
+<text x="1172.0" y="782.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Departemen, Jabatan</text>
+<rect x="916.2" y="1318.0" width="167.5" height="44.0" rx="0" fill="#EAF2FB" stroke="none" stroke-width="0"/>
+<line x1="916.2" y1="1318.0" x2="1083.8" y2="1318.0" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="916.2" y1="1362.0" x2="1083.8" y2="1362.0" stroke="#2B2B4F" stroke-width="2"/>
+<line x1="960.2" y1="1318.0" x2="960.2" y2="1362.0" stroke="#2B2B4F" stroke-width="1.4"/>
+<text x="938.2" y="1345.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">D4</text>
+<text x="1022.0" y="1344.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Pengajuan Izin</text>
+<polyline points="90.0,615.6 90.0,112.0 1182.0,112.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="341.5" y="102.2" width="217.0" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="450.0" y="116.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">kredensial &amp; device_id (Karyawan)</text>
+<polyline points="1160.0,150.0 125.0,150.0 125.0,615.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="369.5" y="140.2" width="161.0" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="450.0" y="154.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">token &amp; profil (Karyawan)</text>
+<polyline points="1783.0,1066.0 1840.0,1066.0 1840.0,130.0 1335.0,130.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1521.8" y="120.2" width="196.5" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1620.0" y="134.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">kredensial &amp; device_id (Atasan)</text>
+<polyline points="1336.0,208.0 1862.0,208.0 1862.0,1094.0 1783.0,1094.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1549.8" y="198.2" width="140.5" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1620.0" y="212.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">token &amp; profil (Atasan)</text>
+<polyline points="1686.5,420.3 1326.4,251.3" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1355.2" y="340.4" width="148.2" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1429.3" y="354.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">kredensial admin (web)</text>
+<polyline points="1338.3,226.0 1720.9,405.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1416.0" y="236.8" width="105.3" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1468.6" y="251.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">sesi login admin</text>
+<polyline points="1171.0,247.2 1007.7,313.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1059.1" y="298.5" width="108.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1113.4" y="312.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">token &amp;</text>
+<text x="1113.4" y="328.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">device_id terikat</text>
+<polyline points="955.9,304.4 1160.5,221.3" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1003.6" y="218.2" width="63.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1035.3" y="232.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data akun</text>
+<text x="1035.3" y="248.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; peran</text>
+<polyline points="120.8,615.6 333.3,500.9" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="115.6" y="496.9" width="148.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="189.7" y="511.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">embedding &amp; foto wajah</text>
+<text x="189.7" y="526.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">(3–5 sampel)</text>
+<polyline points="346.6,525.5 160.7,625.8" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="227.1" y="596.2" width="118.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="286.3" y="610.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">status pendaftaran</text>
+<text x="286.3" y="626.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">wajah</text>
+<polyline points="509.9,489.4 732.1,574.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="566.4" y="470.0" width="143.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="637.9" y="484.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">embedding terenkripsi</text>
+<text x="637.9" y="499.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; foto referensi</text>
+<polyline points="664.5,578.5 499.9,515.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="527.8" y="563.6" width="82.8" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="569.2" y="577.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">status wajah</text>
+<text x="569.2" y="593.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">aktif</text>
+<polyline points="152.2,664.4 362.6,858.1" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="208.0" y="672.8" width="190.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="303.1" y="687.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">permintaan absen, embedding,</text>
+<text x="303.1" y="702.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">GPS, foto bukti</text>
+<polyline points="343.6,878.7 110.9,664.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="154.6" y="802.9" width="98.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="203.7" y="817.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">hasil &amp; riwayat</text>
+<text x="203.7" y="832.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">absensi</text>
+<polyline points="733.6,625.6 486.0,865.9" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="557.4" y="685.5" width="70.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="592.4" y="699.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">embedding</text>
+<text x="592.4" y="715.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">terdaftar</text>
+<polyline points="672.8,855.6 508.3,904.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="542.5" y="899.5" width="118.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="601.5" y="913.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">jadwal, hari libur,</text>
+<text x="601.5" y="929.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">lokasi kantor</text>
+<polyline points="509.4,951.7 734.5,1044.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="581.5" y="940.3" width="114.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="638.5" y="954.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">transaksi absensi</text>
+<text x="638.5" y="970.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">+ foto bukti</text>
+<polyline points="690.3,1056.4 498.7,977.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="533.0" y="1035.8" width="93.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="579.5" y="1050.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">status absensi</text>
+<text x="579.5" y="1065.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">hari ini</text>
+<polyline points="1712.0,1104.4 1510.5,1173.7" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1580.5" y="1155.3" width="84.8" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1622.9" y="1169.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">keputusan</text>
+<text x="1622.9" y="1185.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">setuju / tolak</text>
+<polyline points="1501.4,1147.2 1697.0,1080.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1532.9" y="1058.7" width="107.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1586.4" y="1072.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">daftar pengajuan</text>
+<text x="1586.4" y="1088.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; rekap tim</text>
+<polyline points="1339.1,1233.8 1083.8,1325.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1184.4" y="1294.7" width="77.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1223.2" y="1308.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">pengajuan &amp;</text>
+<text x="1223.2" y="1324.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">keputusan</text>
+<polyline points="1020.0,1318.0 1329.7,1207.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1116.6" y="1224.0" width="95.8" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1164.5" y="1238.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data pengajuan</text>
+<polyline points="1329.5,1173.5 829.7,1082.7" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1033.6" y="1148.6" width="129.8" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1098.5" y="1162.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">status izin/sakit/cuti</text>
+<text x="1098.5" y="1178.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">(saat disetujui)</text>
+<polyline points="1166.5,795.6 1370.3,1112.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1194.9" y="1005.5" width="99.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1244.7" y="1019.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">relasi atasan</text>
+<text x="1244.7" y="1035.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; data pemohon</text>
+<polyline points="1686.5,450.8 1512.0,472.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1553.6" y="478.6" width="151.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1629.4" y="492.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data master &amp; jadwal,</text>
+<text x="1629.4" y="508.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">reset wajah / perangkat</text>
+<polyline points="1508.5,444.8 1686.5,422.6" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1554.8" y="388.8" width="78.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1594.1" y="403.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data master</text>
+<text x="1594.1" y="418.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; jadwal</text>
+<polyline points="1358.5,538.4 1173.1,744.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1147.2" y="617.0" width="129.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1211.7" y="631.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data karyawan,</text>
+<text x="1211.7" y="646.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">departemen, jabatan</text>
+<polyline points="1339.2,514.1 807.0,804.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1139.2" y="629.4" width="130.8" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1204.6" y="643.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">jadwal, shift, lokasi,</text>
+<text x="1204.6" y="659.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">hari libur</text>
+<polyline points="1331.5,444.7 1007.7,352.2" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1127.4" y="361.3" width="100.0" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1177.4" y="375.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">reset device_id</text>
+<polyline points="1329.7,487.8 855.5,581.2" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1103.4" y="485.6" width="110.8" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1158.8" y="499.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">hapus data wajah</text>
+<polyline points="1738.4,454.4 1487.7,767.7" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1602.7" y="633.3" width="120.5" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1662.9" y="647.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">koreksi absensi,</text>
+<text x="1662.9" y="663.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">parameter laporan</text>
+<polyline points="1465.9,750.3 1702.5,454.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1475.1" y="545.1" width="119.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1534.7" y="559.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">monitoring, rekap,</text>
+<text x="1534.7" y="575.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">berkas CSV</text>
+<polyline points="1339.3,874.2 829.7,1059.5" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1101.9" y="966.3" width="93.0" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1148.4" y="980.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">koreksi status</text>
+<text x="1148.4" y="996.1" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; jam</text>
+<polyline points="789.5,1044.4 1329.8,847.9" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="955.0" y="929.2" width="81.8" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="995.9" y="943.3" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data absensi</text>
+<polyline points="1254.4,793.2 1330.2,810.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1244.2" y="750.3" width="95.3" height="35.2" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="1291.8" y="764.5" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">data karyawan</text>
+<text x="1291.8" y="780.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; departemen</text>
+<polyline points="90.0,664.4 90.0,1425.0 1398.0,1425.0 1398.0,1282.0" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="244.8" y="1415.2" width="170.5" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="330.0" y="1429.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">pengajuan izin / cuti / sakit</text>
+<polyline points="1442.0,1282.0 1442.0,1458.0 125.0,1458.0 125.0,664.4" fill="none" stroke="#2B2B4F" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="263.1" y="1448.2" width="133.8" height="19.6" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="330.0" y="1462.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">status pengajuan izin</text></svg>

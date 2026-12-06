@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1284" viewBox="0 0 1500 1284"><defs><marker id="aF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#2B2B4F"/></marker><marker id="aO" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#2B2B4F" stroke-width="1.6"/></marker><marker id="aT" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M1,1 L15,8 L1,15 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDo" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDf" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#2B2B4F" stroke="#2B2B4F" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="750.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1E1E49">Gantt Chart — Jadwal Pelaksanaan Proyek SIAKAR (WBS Fase 1–4)</text>
+<text x="750.0" y="58.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#5B5B7A">Minggu 1 Fondasi &amp; Data · Minggu 2 Model &amp; Fitur Inti · Minggu 3 Integrasi · Minggu 4 Stabilisasi &amp; Demo</text>
+<rect x="770.0" y="78.0" width="182.0" height="26.0" rx="0" fill="#1E1E49" stroke="#fff" stroke-width="1"/>
+<text x="861.0" y="96.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">Fase 1 — Minggu 1</text>
+<rect x="952.0" y="78.0" width="182.0" height="26.0" rx="0" fill="#1E1E49" stroke="#fff" stroke-width="1"/>
+<text x="1043.0" y="96.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">Fase 2 — Minggu 2</text>
+<rect x="1134.0" y="78.0" width="182.0" height="26.0" rx="0" fill="#1E1E49" stroke="#fff" stroke-width="1"/>
+<text x="1225.0" y="96.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">Fase 3 — Minggu 3</text>
+<rect x="1316.0" y="78.0" width="182.0" height="26.0" rx="0" fill="#1E1E49" stroke="#fff" stroke-width="1"/>
+<text x="1407.0" y="96.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#fff">Fase 4 — Minggu 4</text>
+<rect x="770.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="783.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">1</text>
+<rect x="796.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="809.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">2</text>
+<rect x="822.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="835.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">3</text>
+<rect x="848.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="861.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">4</text>
+<rect x="874.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="887.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">5</text>
+<rect x="900.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="913.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">6</text>
+<rect x="926.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="939.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">7</text>
+<rect x="952.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="965.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">8</text>
+<rect x="978.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="991.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">9</text>
+<rect x="1004.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1017.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">10</text>
+<rect x="1030.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1043.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">11</text>
+<rect x="1056.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1069.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">12</text>
+<rect x="1082.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1095.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">13</text>
+<rect x="1108.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1121.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">14</text>
+<rect x="1134.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1147.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">15</text>
+<rect x="1160.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1173.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">16</text>
+<rect x="1186.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1199.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">17</text>
+<rect x="1212.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1225.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">18</text>
+<rect x="1238.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1251.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">19</text>
+<rect x="1264.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1277.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">20</text>
+<rect x="1290.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#F1F7EF" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1303.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">21</text>
+<rect x="1316.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1329.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">22</text>
+<rect x="1342.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1355.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">23</text>
+<rect x="1368.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1381.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">24</text>
+<rect x="1394.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1407.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">25</text>
+<rect x="1420.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1433.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">26</text>
+<rect x="1446.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1459.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">27</text>
+<rect x="1472.0" y="104.0" width="26.0" height="20.0" rx="0" fill="#E6EEE8" stroke="#CFDDD2" stroke-width="0.8"/>
+<text x="1485.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#5B5B7A">28</text>
+<text x="20.0" y="118.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="start" fill="#1E1E49">ID &amp; Tugas WBS</text>
+<text x="762.0" y="96.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" text-anchor="end" fill="#5B5B7A">Jalur</text>
+<rect x="14.0" y="130.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="145.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-101  Buat monorepo (mobile/ admin/ ml/ docs/), .gitignore (data, .env, venv), salin AGENTS.md ke root</text>
+<text x="762.0" y="145.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ALL</text>
+<rect x="771.5" y="134.0" width="23.0" height="14.0" rx="3" fill="#C0392B" stroke="#C0392B" stroke-width="1.6"/>
+<text x="20.0" y="167.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-102  Siapkan venv Python + requirements.txt (TensorFlow versi yang cocok dengan Python), uji instalasi</text>
+<text x="762.0" y="167.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="771.5" y="156.0" width="49.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="174.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="189.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-103  Unduh/siapkan subset DigiFace-1M, baca LICENSE, catat sitasi</text>
+<text x="762.0" y="189.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="797.5" y="178.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="20.0" y="211.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-104  Tulis preprocess.py + preprocess.json + tes unit</text>
+<text x="762.0" y="211.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="797.5" y="200.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="218.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="233.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-105  Skrip split per identitas (A/B/C) + pasangan verifikasi, seed dikunci</text>
+<text x="762.0" y="233.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="823.5" y="222.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="20.0" y="255.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-106  Baseline klasik HOG/LBP + evaluasi §6</text>
+<text x="762.0" y="255.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="849.5" y="244.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="262.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="277.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-107  Uji 1 epoch CNN pada subset kecil; ukur waktu; putuskan n_identities dan ukuran input</text>
+<text x="762.0" y="277.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="875.5" y="266.0" width="49.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="20.0" y="299.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-108  Cari sumber data non-wajah (detektor) dan data liveness + lisensi</text>
+<text x="762.0" y="299.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="901.5" y="288.0" width="49.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="306.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="321.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-111  Proyek Laravel, koneksi MySQL, timezone Asia/Jakarta, Sanctum</text>
+<text x="762.0" y="321.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="771.5" y="310.0" width="49.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<text x="20.0" y="343.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-112  Migrasi semua tabel (DESIGN §5), model, seeder demo</text>
+<text x="762.0" y="343.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="797.5" y="332.0" width="75.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<rect x="14.0" y="350.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="365.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-113  ApiResponse, /auth/login (+device binding), /auth/logout, /me</text>
+<text x="762.0" y="365.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="849.5" y="354.0" width="49.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<text x="20.0" y="387.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-121  Proyek Flutter, struktur Clean Architecture, DI, router, tema dari token</text>
+<text x="762.0" y="387.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="797.5" y="376.0" width="49.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<rect x="14.0" y="394.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="409.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-122  Dio client + interceptor + pemetaan error; layar Login terhubung API</text>
+<text x="762.0" y="409.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="849.5" y="398.0" width="75.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<text x="20.0" y="431.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-131  Sinkronkan laporan analisis sesuai DECISIONS §5; ajukan Q-1, Q-5, Q-7 ke dosen</text>
+<text x="762.0" y="431.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="901.5" y="420.0" width="49.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<rect x="14.0" y="438.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="453.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-132  Laporan progres minggu 1 + tautan Drive</text>
+<text x="762.0" y="453.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="927.5" y="442.0" width="23.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<line x1="14.0" y1="460.0" x2="1480.0" y2="460.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<text x="20.0" y="475.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-201  Arsitektur CNN embedding + pipeline tf.data + augmentasi</text>
+<text x="762.0" y="475.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="953.5" y="464.0" width="49.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="482.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="497.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-202  Latih model penuh dengan checkpoint tiap epoch; evaluasi klasifikasi + verifikasi</text>
+<text x="762.0" y="497.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="979.5" y="486.0" width="101.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="20.0" y="519.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-203  Ablasi minimal (2–3 percobaan) + analisis</text>
+<text x="762.0" y="519.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1031.5" y="508.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="526.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="541.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-204  Ekspor TFLite + uji paritas Keras↔TFLite + golden vectors (jangan tunda)</text>
+<text x="762.0" y="541.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1057.5" y="530.0" width="75.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="20.0" y="563.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-205  Detektor wajah (data negatif dari T-108) + evaluasi</text>
+<text x="762.0" y="563.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1005.5" y="552.0" width="101.0" height="14.0" rx="3" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<rect x="14.0" y="570.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="585.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-211  FaceMatchService (cosine), GeofenceService (Haversine) + tes unit</text>
+<text x="762.0" y="585.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="953.5" y="574.0" width="75.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<text x="20.0" y="607.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-212  /face/enroll, /face/status (enkripsi, rata-rata, foto privat)</text>
+<text x="762.0" y="607.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="1005.5" y="596.0" width="49.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<rect x="14.0" y="614.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="629.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-213  /attendance/today, check-in, check-out, history sesuai urutan API §3.3</text>
+<text x="762.0" y="629.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="1031.5" y="618.0" width="75.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<text x="20.0" y="651.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-221  Port praproses Dart + embedding_service (TFLite) + tes paritas dengan golden vectors</text>
+<text x="762.0" y="651.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="1057.5" y="640.0" width="75.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<rect x="14.0" y="658.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="673.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-222  Kamera + oval panduan + GPS + izin (kontekstual)</text>
+<text x="762.0" y="673.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="953.5" y="662.0" width="75.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<text x="20.0" y="695.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-223  Registrasi wajah end-to-end</text>
+<text x="762.0" y="695.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="1031.5" y="684.0" width="101.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<rect x="14.0" y="702.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="717.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-231  Layout Blade + komponen (token desain) + login admin</text>
+<text x="762.0" y="717.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ADM</text>
+<rect x="953.5" y="706.0" width="49.0" height="14.0" rx="3" fill="#338F4A" stroke="#338F4A" stroke-width="1.6"/>
+<text x="20.0" y="739.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-232  CRUD karyawan, departemen, jabatan</text>
+<text x="762.0" y="739.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ADM</text>
+<rect x="1005.5" y="728.0" width="75.0" height="14.0" rx="3" fill="#338F4A" stroke="#338F4A" stroke-width="1.6"/>
+<rect x="14.0" y="746.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="761.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-233  Laporan progres minggu 2; mulai bab AI di laporan dari ML_SPEC</text>
+<text x="762.0" y="761.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="1083.5" y="750.0" width="49.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<line x1="14.0" y1="768.0" x2="1480.0" y2="768.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<text x="20.0" y="783.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-301  Absen masuk/pulang end-to-end (detektor → embedding → API → hasil)</text>
+<text x="762.0" y="783.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="1135.5" y="772.0" width="101.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<rect x="14.0" y="790.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="805.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-302  Beranda, Riwayat, Profil</text>
+<text x="762.0" y="805.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="1187.5" y="794.0" width="75.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<text x="20.0" y="827.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-303  Integrasi detektor ke kamera; liveness L1 (challenge-response)</text>
+<text x="762.0" y="827.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML+MOB</text>
+<rect x="1135.5" y="816.0" width="127.0" height="14.0" rx="3" fill="#4A6FA5" stroke="#4A6FA5" stroke-width="1.6"/>
+<rect x="14.0" y="834.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="849.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-304  Ukur latensi di ponsel; uji asap singkat di ponsel (bukan akurasi) untuk memeriksa selisih domain</text>
+<text x="762.0" y="849.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1239.5" y="838.0" width="75.0" height="14.0" rx="3" fill="#fff" stroke="#7B5EA7" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="20.0" y="871.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-311  /leaves, /approvals, /team/recap + transaksi persetujuan</text>
+<text x="762.0" y="871.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">BE</text>
+<rect x="1135.5" y="860.0" width="49.0" height="14.0" rx="3" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<rect x="14.0" y="878.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="893.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-321  Fitur izin (karyawan) + persetujuan + rekap (atasan)</text>
+<text x="762.0" y="893.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">MOB</text>
+<rect x="1187.5" y="882.0" width="101.0" height="14.0" rx="3" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<text x="20.0" y="915.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-331  CRUD shift, jadwal, lokasi, hari libur</text>
+<text x="762.0" y="915.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ADM</text>
+<rect x="1135.5" y="904.0" width="75.0" height="14.0" rx="3" fill="#338F4A" stroke="#338F4A" stroke-width="1.6"/>
+<rect x="14.0" y="922.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="937.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-332  Koreksi absensi + rekap laporan + CSV</text>
+<text x="762.0" y="937.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ADM</text>
+<rect x="1213.5" y="926.0" width="75.0" height="14.0" rx="3" fill="#338F4A" stroke="#338F4A" stroke-width="1.6"/>
+<text x="20.0" y="959.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-333  Proposal PM2 (3–5 hal, PDF) dari PRD/DESIGN; laporan progres minggu 3</text>
+<text x="762.0" y="959.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="1265.5" y="948.0" width="49.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<rect x="14.0" y="966.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="981.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-334  (Bila waktu ada) Liveness L2 atau loss margin</text>
+<text x="762.0" y="981.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1213.5" y="970.0" width="101.0" height="14.0" rx="3" fill="#fff" stroke="#7B5EA7" stroke-width="2" stroke-dasharray="4 2"/>
+<line x1="14.0" y1="988.0" x2="1480.0" y2="988.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<text x="20.0" y="1003.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-401  Bekukan fitur (tidak ada fitur baru). Perbaiki bug</text>
+<text x="762.0" y="1003.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ALL</text>
+<rect x="1317.5" y="992.0" width="49.0" height="14.0" rx="3" fill="#C0392B" stroke="#C0392B" stroke-width="1.6"/>
+<rect x="14.0" y="1010.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="1025.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-402  Gladi demo penuh sesuai PRD §8 di perangkat dan jaringan yang akan dipakai</text>
+<text x="762.0" y="1025.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ALL</text>
+<rect x="1343.5" y="1014.0" width="49.0" height="14.0" rx="3" fill="#C0392B" stroke="#C0392B" stroke-width="1.6"/>
+<text x="20.0" y="1047.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-403  Finalisasi analysis.md: hasil, perbandingan, ablasi, keterbatasan selisih domain</text>
+<text x="762.0" y="1047.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ML</text>
+<rect x="1317.5" y="1036.0" width="75.0" height="14.0" rx="3" fill="#fff" stroke="#7B5EA7" stroke-width="2" stroke-dasharray="4 2"/>
+<rect x="14.0" y="1054.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="1069.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-404  Laporan AI (konsep, kode, hasil, analisis per tahap §8 ML_SPEC)</text>
+<text x="762.0" y="1069.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="1317.5" y="1058.0" width="101.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="20.0" y="1091.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-405  Laporan akhir PM2 / MPPL, sinkron dengan DECISIONS</text>
+<text x="762.0" y="1091.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="1343.5" y="1080.0" width="75.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<rect x="14.0" y="1098.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="1113.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-406  Siapkan demo: server berjalan, data seed, cadangan rekaman layar, skrip presentasi</text>
+<text x="762.0" y="1113.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ALL</text>
+<rect x="1369.5" y="1102.0" width="49.0" height="14.0" rx="3" fill="#fff" stroke="#C0392B" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="20.0" y="1135.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-407  Laporan progres minggu 4 + pengumpulan</text>
+<text x="762.0" y="1135.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">DOC</text>
+<rect x="1395.5" y="1124.0" width="49.0" height="14.0" rx="3" fill="#fff" stroke="#8A8AA8" stroke-width="2" stroke-dasharray="4 2"/>
+<rect x="14.0" y="1142.0" width="1466.0" height="22.0" rx="0" fill="#FAFCF9" stroke="none" stroke-width="0"/>
+<text x="20.0" y="1157.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">T-408  Cadangan: 3 hari terakhir hanya untuk perbaikan dan latihan presentasi</text>
+<text x="762.0" y="1157.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="end" fill="#5B5B7A">ALL</text>
+<rect x="1421.5" y="1146.0" width="75.0" height="14.0" rx="3" fill="#fff" stroke="#C0392B" stroke-width="2" stroke-dasharray="4 2"/>
+<line x1="770.0" y1="104.0" x2="770.0" y2="1164.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<line x1="952.0" y1="104.0" x2="952.0" y2="1164.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<line x1="1134.0" y1="104.0" x2="1134.0" y2="1164.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<line x1="1316.0" y1="104.0" x2="1316.0" y2="1164.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<line x1="1498.0" y1="104.0" x2="1498.0" y2="1164.0" stroke="#9AA9A0" stroke-width="1.2"/>
+<rect x="20.0" y="1182.0" width="16.0" height="12.0" rx="2" fill="#7B5EA7" stroke="#7B5EA7" stroke-width="1.6"/>
+<text x="42.0" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">ML</text>
+<rect x="84.8" y="1182.0" width="16.0" height="12.0" rx="2" fill="#2E86AB" stroke="#2E86AB" stroke-width="1.6"/>
+<text x="106.8" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">MOB</text>
+<rect x="157.5" y="1182.0" width="16.0" height="12.0" rx="2" fill="#E08A1E" stroke="#E08A1E" stroke-width="1.6"/>
+<text x="179.5" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">BE</text>
+<rect x="219.5" y="1182.0" width="16.0" height="12.0" rx="2" fill="#338F4A" stroke="#338F4A" stroke-width="1.6"/>
+<text x="241.5" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">ADM</text>
+<rect x="292.2" y="1182.0" width="16.0" height="12.0" rx="2" fill="#8A8AA8" stroke="#8A8AA8" stroke-width="1.6"/>
+<text x="314.2" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">DOC</text>
+<rect x="362.2" y="1182.0" width="16.0" height="12.0" rx="2" fill="#C0392B" stroke="#C0392B" stroke-width="1.6"/>
+<text x="384.2" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">ALL</text>
+<rect x="432.2" y="1182.0" width="16.0" height="12.0" rx="2" fill="#4A6FA5" stroke="#4A6FA5" stroke-width="1.6"/>
+<text x="454.2" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">ML+MOB</text>
+<rect x="540.8" y="1182.0" width="16.0" height="12.0" rx="2" fill="#5B5B7A" stroke="#5B5B7A" stroke-width="1.6"/>
+<text x="562.8" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">Bar penuh = tugas selesai</text>
+<rect x="743.5" y="1182.0" width="16.0" height="12.0" rx="2" fill="#fff" stroke="#5B5B7A" stroke-width="2" stroke-dasharray="4 2"/>
+<text x="765.5" y="1192.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="start" fill="#1E1E49">Bar putus-putus = belum selesai</text>
+<text x="20.0" y="1220.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#5B5B7A">Keterangan: jalur ML = Machine Learning, MOB = Mobile Flutter, BE = Backend Laravel, ADM = Admin Blade, DOC = Dokumen/Laporan, ALL = seluruh tim.</text>
+<text x="20.0" y="1240.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#5B5B7A">Sumber data: docs/project-kit/TASKS.md (status dibaca otomatis saat generasi). Hari 1–28 = kalender relatif proyek 4 minggu.</text></svg>

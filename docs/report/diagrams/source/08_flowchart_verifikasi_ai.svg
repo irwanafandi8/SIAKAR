@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="1780" viewBox="0 0 1820 1780"><defs><marker id="aF" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0,0 L12,6 L0,12 z" fill="#2B2B4F"/></marker><marker id="aO" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#2B2B4F" stroke-width="1.6"/></marker><marker id="aT" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path d="M1,1 L15,8 L1,15 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDo" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#fff" stroke="#2B2B4F" stroke-width="1.5"/></marker><marker id="aDf" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse"><path d="M1,6 L10,1 L19,6 L10,11 z" fill="#2B2B4F" stroke="#2B2B4F" stroke-width="1.5"/></marker></defs><rect width="100%" height="100%" fill="#ffffff"/><text x="910.0" y="34.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1E1E49">Flowchart — Algoritma Verifikasi Biometrik AI, Liveness L1 &amp; Geofencing</text>
+<text x="910.0" y="58.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="400" text-anchor="middle" fill="#5B5B7A">Alur terpadu On-Device TFLite (Mobile Flutter) → Validasi Otoritatif Server (Laravel API /api/v1/attendance/*)</text>
+<rect x="50.0" y="82.0" width="1140.0" height="835.0" rx="10" fill="#F9FCF9" stroke="#B8CEC0" stroke-width="1.4" stroke-dasharray="8 4"/>
+<text x="74.0" y="104.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" fill="#1F6B33">ZONA 1 — EKSEKUSI ON-DEVICE DI PONSEL ANDROID (FLUTTER + TFLITE)</text>
+<rect x="50.0" y="932.0" width="1140.0" height="785.0" rx="10" fill="#FAFBFD" stroke="#BFC8DE" stroke-width="1.4" stroke-dasharray="8 4"/>
+<text x="74.0" y="955.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" text-anchor="start" fill="#1E1E49">ZONA 2 — EKSEKUSI OTORITATIF DI SERVER BACKEND (LARAVEL + MYSQL)</text>
+<rect x="515.0" y="119.0" width="170.0" height="38.0" rx="19.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="142.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">Mulai</text>
+<polygon points="385.0,192.0 815.0,178.0 815.0,234.0 385.0,234.0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="206.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1E1E49">Pengguna menekan Absen Masuk / Pulang</text>
+<text x="600.0" y="224.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; mengikuti instruksi kamera</text>
+<polyline points="600.0,157.0 600.0,178.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<polygon points="393.0,267.0 825.0,267.0 807.0,321.0 375.0,321.0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="289.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1E1E49">Akuisisi stream frame kamera depan</text>
+<text x="600.0" y="307.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; posisi GPS (lat, long, isMocked)</text>
+<polyline points="600.0,234.0 600.0,267.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="295.0" y="356.0" width="610.0" height="56.0" rx="0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="380.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Praproses citra kontrak D-32 (PreprocessService):</text>
+<text x="600.0" y="396.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">crop oval floor → resize bilinear half_pixel (64×64 &amp; 112×112) → RGB float32 [-1, 1]</text>
+<polyline points="600.0,321.0 600.0,356.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="365.0" y="447.0" width="470.0" height="54.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="377.0" y1="447.0" x2="377.0" y2="501.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="823.0" y1="447.0" x2="823.0" y2="501.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="470.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">Inferensi detector.tflite [1, 64, 64, 3]</text>
+<text x="600.0" y="486.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle" fill="#1E1E49">keluaran: [face_score, cx, cy, w, h]</text>
+<polyline points="600.0,412.0 600.0,447.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<polygon points="600.0,535.0 750.0,578.0 600.0,621.0 450.0,578.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="574.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">face_score ≥ 0,52 &amp;</text>
+<text x="600.0" y="590.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">wajah di dalam oval?</text>
+<polyline points="600.0,501.0 600.0,535.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="355.0" y="657.0" width="490.0" height="54.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="367.0" y1="657.0" x2="367.0" y2="711.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="833.0" y1="657.0" x2="833.0" y2="711.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="680.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Evaluasi Liveness L1 Challenge-Response</text>
+<text x="600.0" y="696.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">(perubahan posisi Δcx, Δcy / skala wajah antar-frame)</text>
+<polyline points="600.0,621.0 600.0,657.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="611.8" y="624.5" width="20.4" height="19.0" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="622.0" y="638.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#338F4A">Ya</text>
+<polygon points="600.0,745.0 750.0,788.0 600.0,831.0 450.0,788.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="784.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Liveness L1 lolos &amp;</text>
+<text x="600.0" y="800.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">isMocked == false?</text>
+<polyline points="600.0,711.0 600.0,745.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="300.0" y="850.0" width="600.0" height="52.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="312.0" y1="850.0" x2="312.0" y2="902.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="888.0" y1="850.0" x2="888.0" y2="902.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="872.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Inferensi siakar_embedding.tflite [1, 112, 112, 3] → vektor 128-d L2-norm</text>
+<text x="600.0" y="888.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; kirim HTTPS POST /api/v1/attendance/* (+ X-Device-Id)</text>
+<polyline points="600.0,831.0 600.0,850.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="611.8" y="830.5" width="20.4" height="19.0" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="622.0" y="844.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#338F4A">Ya</text>
+<path d="M72.5,990.0 L72.5,1066.0 A102.5,10 0 0 0 277.5,1066.0 L277.5,990.0 Z" fill="#F4F4FA" stroke="#2B2B4F" stroke-width="1.6"/>
+<ellipse cx="175.0" cy="990.0" rx="102.5" ry="10.0" fill="#F4F4FA" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="175.0" y="1021.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">MySQL siakar</text>
+<text x="175.0" y="1037.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">pengguna, data_wajah,</text>
+<text x="175.0" y="1052.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">jadwal, lokasi, libur</text>
+<polygon points="600.0,982.0 765.0,1028.0 600.0,1074.0 435.0,1028.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="1024.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Device cocok, wajah aktif,</text>
+<text x="600.0" y="1040.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">bukan libur &amp; ada jadwal?</text>
+<polyline points="600.0,902.0 600.0,982.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<polyline points="277.5,1028.0 435.0,1028.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="5 3" marker-end="url(#aF)"/>
+<rect x="305.6" y="1002.8" width="58.9" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="335.0" y="1016.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5B5B7A">baca data</text>
+<rect x="355.0" y="1115.0" width="490.0" height="54.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="367.0" y1="1115.0" x2="367.0" y2="1169.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="833.0" y1="1115.0" x2="833.0" y2="1169.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="1138.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">GeofenceService: hitung jarak Haversine d (meter)</text>
+<text x="600.0" y="1154.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">terhadap seluruh titik lokasi_kantor</text>
+<polyline points="600.0,1074.0 600.0,1115.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="611.8" y="1078.5" width="20.4" height="19.0" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="622.0" y="1092.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#338F4A">Ya</text>
+<polygon points="600.0,1202.0 745.0,1244.0 600.0,1286.0 455.0,1244.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="1240.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Jarak terdekat</text>
+<text x="600.0" y="1256.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">d ≤ radius_meter?</text>
+<polyline points="600.0,1169.0 600.0,1202.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="355.0" y="1323.0" width="490.0" height="54.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="367.0" y1="1323.0" x2="367.0" y2="1377.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="833.0" y1="1323.0" x2="833.0" y2="1377.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="1346.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">FaceMatchService: dekripsi embedding referensi</text>
+<text x="600.0" y="1362.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; hitung Cosine Similarity s = u · v</text>
+<polyline points="600.0,1286.0 600.0,1323.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="611.8" y="1289.5" width="20.4" height="19.0" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="622.0" y="1303.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#338F4A">Ya</text>
+<polygon points="600.0,1412.0 740.0,1454.0 600.0,1496.0 460.0,1454.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="600.0" y="1450.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Skor kemiripan</text>
+<text x="600.0" y="1466.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">s ≥ 0,2167?</text>
+<polyline points="600.0,1377.0 600.0,1412.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="305.0" y="1529.0" width="590.0" height="50.0" rx="0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="1550.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Tentukan status server (jam_masuk ≤ shift + toleransi → hadir, selain itu terlambat)</text>
+<text x="600.0" y="1566.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">&amp; catat waktu otoritatif Asia/Jakarta</text>
+<polyline points="600.0,1496.0 600.0,1529.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="611.8" y="1499.5" width="20.4" height="19.0" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="622.0" y="1513.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#338F4A">Ya</text>
+<path d="M72.5,1606.0 L72.5,1678.0 A102.5,10 0 0 0 277.5,1678.0 L277.5,1606.0 Z" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<ellipse cx="175.0" cy="1606.0" rx="102.5" ry="10.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="175.0" y="1635.8" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">MySQL absensi &amp;</text>
+<text x="175.0" y="1651.2" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">Private Storage</text>
+<text x="175.0" y="1666.6" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="middle" fill="#1E1E49">(foto bukti)</text>
+<path d="M350.0,1642.0 L376.0,1615.0 L820.0,1615.0 Q856.0,1615.0 856.0,1642.0 Q856.0,1669.0 820.0,1669.0 L376.0,1669.0 Z" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="602.0" y="1638.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Tampilkan status Berhasil (Hadir / Terlambat / Pulang),</text>
+<text x="602.0" y="1654.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">jam tercatat &amp; skor kemiripan wajah</text>
+<polyline points="600.0,1579.0 600.0,1615.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<polyline points="305.0,1554.0 175.0,1554.0 175.0,1596.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="198.8" y="1530.8" width="102.4" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="250.0" y="1544.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#338F4A">simpan transaksi</text>
+<rect x="510.0" y="1714.0" width="180.0" height="40.0" rx="20.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="600.0" y="1738.9" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#1E1E49">Selesai</text>
+<polyline points="600.0,1669.0 600.0,1714.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<line x1="1245.0" y1="578.0" x2="1245.0" y2="1454.0" stroke="#A32121" stroke-width="1.8"/>
+<line x1="750.0" y1="578.0" x2="1245.0" y2="578.0" stroke="#A32121" stroke-width="1.7"/>
+<rect x="885.1" y="555.8" width="159.9" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="965.0" y="569.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#A32121">Tidak (FACE_NOT_IN_OVAL)</text>
+<line x1="750.0" y1="788.0" x2="1245.0" y2="788.0" stroke="#A32121" stroke-width="1.7"/>
+<rect x="877.0" y="765.8" width="176.0" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="965.0" y="779.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#A32121">Tidak (LIVENESS / MOCK_GPS)</text>
+<line x1="765.0" y1="1028.0" x2="1245.0" y2="1028.0" stroke="#A32121" stroke-width="1.7"/>
+<rect x="837.1" y="1005.8" width="255.8" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="965.0" y="1019.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#A32121">Tidak (403 / 409 / HOLIDAY / NO_SCHEDULE)</text>
+<line x1="745.0" y1="1244.0" x2="1245.0" y2="1244.0" stroke="#A32121" stroke-width="1.7"/>
+<rect x="860.7" y="1221.8" width="208.6" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="965.0" y="1235.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#A32121">Tidak (422 OUT_OF_RADIUS + jarak)</text>
+<line x1="740.0" y1="1454.0" x2="1245.0" y2="1454.0" stroke="#A32121" stroke-width="1.7"/>
+<rect x="859.6" y="1431.8" width="210.7" height="18.4" rx="3" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="965.0" y="1445.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="11.5" font-weight="400" text-anchor="middle" fill="#A32121">Tidak (422 FACE_MISMATCH + skor)</text>
+<path d="M1310.0,1454.0 L1336.0,1417.0 L1640.0,1417.0 Q1676.0,1417.0 1676.0,1454.0 Q1676.0,1491.0 1640.0,1491.0 L1336.0,1491.0 Z" fill="#FBE3E3" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1492.0" y="1442.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Tampilkan pesan penolakan</text>
+<text x="1492.0" y="1458.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Bahasa Indonesia sesuai kode</text>
+<text x="1492.0" y="1474.4" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" fill="#1E1E49">kesalahan ke layar pengguna</text>
+<polyline points="1245.0,1454.0 1307.0,1454.0" fill="none" stroke="#A32121" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<polyline points="1490.0,1491.0 1490.0,1734.0 690.0,1734.0" fill="none" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#aF)"/>
+<rect x="1235.0" y="82.0" width="535.0" height="458.0" rx="8" fill="#FFFFFF" stroke="#2B2B4F" stroke-width="1.6"/>
+<rect x="1235.0" y="82.0" width="535.0" height="34.0" rx="8" fill="#1E1E49" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1502.5" y="105.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" text-anchor="middle" fill="#fff">Legenda Simbol Standar Flowchart</text>
+<rect x="1271.0" y="130.0" width="132.0" height="28.0" rx="14.0" fill="#E3F3E7" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1337.0" y="147.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1E1E49">Mulai/Selesai</text>
+<text x="1445.0" y="149.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Terminator (awal / akhir algoritma)</text>
+<polygon points="1271.0,190.0 1403.0,176.0 1403.0,208.0 1271.0,208.0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1337.0" y="200.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Input Manual</text>
+<text x="1445.0" y="197.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Manual Input (aksi langsung pengguna)</text>
+<polygon points="1277.0,225.0 1408.0,225.0 1397.0,255.0 1266.0,255.0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1337.0" y="243.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Input / Output</text>
+<text x="1445.0" y="245.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Input-Output (kamera &amp; sensor GPS)</text>
+<rect x="1271.0" y="273.0" width="132.0" height="30.0" rx="0" fill="#fff" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1337.0" y="291.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Proses</text>
+<text x="1445.0" y="293.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Processing (pengolahan komputasi)</text>
+<rect x="1269.0" y="322.0" width="136.0" height="32.0" rx="0" fill="#EAF2FB" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="1281.0" y1="322.0" x2="1281.0" y2="354.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<line x1="1393.0" y1="322.0" x2="1393.0" y2="354.0" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1337.0" y="341.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Sub-proses</text>
+<text x="1445.0" y="343.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Predefined Process (modul TFLite / Service)</text>
+<polygon points="1337.0,373.0 1402.0,396.0 1337.0,419.0 1272.0,396.0" fill="#FFF6DC" stroke="#2B2B4F" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="1337.0" y="399.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Kondisi?</text>
+<text x="1445.0" y="401.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Decision (percabangan logika Ya / Tidak)</text>
+<path d="M1281.0,447.0 L1281.0,473.0 A56.0,10 0 0 0 1393.0,473.0 L1393.0,447.0 Z" fill="#F4F4FA" stroke="#2B2B4F" stroke-width="1.6"/>
+<ellipse cx="1337.0" cy="447.0" rx="56.0" ry="10.0" fill="#F4F4FA" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1337.0" y="468.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">DB / Disk</text>
+<text x="1445.0" y="465.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Disk / Online Storage (MySQL &amp; Storage)</text>
+<path d="M1271.0,514.0 L1297.0,498.0 L1373.0,498.0 Q1409.0,498.0 1409.0,514.0 Q1409.0,530.0 1373.0,530.0 L1297.0,530.0 Z" fill="#fff" stroke="#2B2B4F" stroke-width="1.6"/>
+<text x="1339.0" y="517.7" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="10.5" font-weight="400" text-anchor="middle" fill="#1E1E49">Layar UI</text>
+<text x="1445.0" y="519.0" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#1E1E49">Display (tampilan informasi ke layar)</text></svg>
