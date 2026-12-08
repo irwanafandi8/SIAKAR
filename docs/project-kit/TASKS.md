@@ -77,7 +77,7 @@ Format tugas: `ID` · jalur · deskripsi · **Selesai bila** (kriteria yang dapa
 | T-402 | ALL   | ✅ Gladi demo penuh sesuai PRD §8 di perangkat dan jaringan yang akan dipakai                      | Audit 8 skenario demo & panduan langkah-demi-langkah + mitigasi R-02 disusun di `docs/project-kit/DEMO_CHECKLIST.md` |
 | T-403 | ML    | Finalisasi `analysis.md`: hasil, perbandingan, ablasi, keterbatasan selisih domain | Dokumen final ditinjau                                 |
 | T-404 | DOC   | Laporan AI (konsep, kode, hasil, analisis per tahap §8 ML_SPEC)                    | Final                                                  |
-| T-405 | DOC   | Laporan akhir PM2 / MPPL, sinkron dengan DECISIONS                                 | Final                                                  |
+| T-405 | DOC   | ✅ Laporan akhir PM2 / MPPL, sinkron dengan DECISIONS                                 | `docs/report/Laporan_Akhir_MPPL_SIAKAR.docx` + 12 diagram PNG/SVG selesai & terverifikasi |
 | T-406 | ALL   | Siapkan demo: server berjalan, data seed, cadangan rekaman layar, skrip presentasi | Siap                                                   |
 | T-407 | DOC   | Laporan progres minggu 4 + pengumpulan                                             | Terkirim                                               |
 | T-408 | ALL   | Cadangan: 3 hari terakhir hanya untuk perbaikan dan latihan presentasi             | Tidak ada pekerjaan fitur                              |
